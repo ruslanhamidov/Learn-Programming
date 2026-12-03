@@ -34,13 +34,20 @@
 ### Start Learning Javascript to make your webpage dynamic
 
 - Continue freecodecamp with Javascript certication [freecodecamp](https://www.freecodecamp.org/learn/javascript-v9/)
-- “Eloquent JavaScript” by Marijn Haverbeke is book to understand Javascript as a programming language
+- “Eloquent JavaScript” by Marijn Haverbeke is book to understand Javascript as a programming language(can be a little complicated)
+
+Advanced book to dive into Javascript:
+- [You don't know JS](https://github.com/getify/You-Dont-Know-JS/blob/2nd-ed/get-started/README.md)
 
 #### Additional Book for Web Development
 - Learning Web Design by Jennifer Niederst Robbins
 
 ### Practice Javascript
 - Daily Javascript projects [javascript30](https://javascript30.com/)
+
+## Why Javascript?
+
+The reason for me to choose JS for this roadmap was simply the number of open roles, community and accessibility of this language. You can still learn other stuff for free, but getting foundations in JS then switching to different technology will be more convenient for you at the start
 
 ### LEVEL 2: Frameworks and Projects
 
