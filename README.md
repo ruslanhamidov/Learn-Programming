@@ -42,11 +42,15 @@
 ### Practice Javascript
 - Daily Javascript projects [javascript30](https://javascript30.com/)
 
-### LEVEL 2: 
+### LEVEL 2: Frameworks and Projects
 
 <p><i>Do not start this part if you don't feel confident about Javascript</i></p>
 
 
 <p><i>Best exercise prep for this part [Codesmith Javascript](https://csx.codesmith.io)</i></p>
+
+- Free Full-stack MERN course from University of Helsinki [fullstackopen](fullstackopen.com)
+- Continue with projects from best free course in the internet [TheOdinProject](theodinproject.com)
+
 
 
