@@ -53,4 +53,10 @@
 - Continue with projects from best free course in the internet [TheOdinProject](theodinproject.com)
 
 
+By the end of the Part 2 you should be proficient in Full-stack web development
+
+If you don't have ideas about projects to learn try these [backend projects](https://roadmap.sh/backend/projects).
+Every single might not be suitable for your knowledge, so you will get back to them(main rule to not rush).
+You can watch Youtube tutorials, just to see how other people code, but don't get frustrated if they code too fast because they usually prepare for a video recording.
+
 
