@@ -47,7 +47,7 @@
 <p><i>Do not start this part if you don't feel confident about Javascript</i></p>
 
 
-<p><i>Best exercise prep for this part [Codesmith Javascript](https://csx.codesmith.io) </i></p>
+<i>Best exercise prep for this part [Codesmith Javascript](https://csx.codesmith.io)</i>
 
 - Free Full-stack MERN course from University of Helsinki [fullstackopen](fullstackopen.com)
 - Continue with projects from best free course in the internet [TheOdinProject](theodinproject.com)
