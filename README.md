@@ -45,7 +45,7 @@ Advanced book to dive into Javascript:
 ### Practice Javascript
 - Daily Javascript projects [javascript30](https://javascript30.com/)
 
-## Why Javascript?
+### Why Javascript?
 
 The reason for me to choose JS for this roadmap was simply the number of open roles, community and accessibility of this language. You can still learn other stuff for free, but getting foundations in JS then switching to different technology will be more convenient for you at the start
 
